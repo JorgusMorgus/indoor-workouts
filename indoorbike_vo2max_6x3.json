@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "personal-vo2max-6x3",
+  "name": "VO2max 6 x 3 Minuten",
+  "description": "10 min Einrollen, 6 x 3 min bei 115 % FTP mit je 3 min locker bei 50 % FTP, 5 min Ausrollen.",
+  "tags": [
+    "VO2 Max",
+    "Intervals"
+  ],
+  "segments": [
+    {
+      "lengthInSeconds": 600,
+      "powerPercentFTP": 50,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 180,
+      "powerPercentFTP": 115,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 180,
+      "powerPercentFTP": 50,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 180,
+      "powerPercentFTP": 115,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 180,
+      "powerPercentFTP": 50,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 180,
+      "powerPercentFTP": 115,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 180,
+      "powerPercentFTP": 50,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 180,
+      "powerPercentFTP": 115,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 180,
+      "powerPercentFTP": 50,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 180,
+      "powerPercentFTP": 115,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 180,
+      "powerPercentFTP": 50,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 180,
+      "powerPercentFTP": 115,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 180,
+      "powerPercentFTP": 50,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 300,
+      "powerPercentFTP": 45,
+      "intervalType": "CONSTANT"
+    }
+  ]
+}
