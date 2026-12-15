@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "bw2_d8d42e83fa",
+  "name": "120min 110 Watt",
+  "description": "120 min 110 W, 3 min Ausfahren. FTP 200 W.",
+  "tags": [
+    "Steady"
+  ],
+  "segments": [
+    {
+      "lengthInSeconds": 7200,
+      "powerPercentFTP": 55,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 60,
+      "powerPercentFTP": 50,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 60,
+      "powerPercentFTP": 45,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 60,
+      "powerPercentFTP": 40,
+      "intervalType": "CONSTANT"
+    }
+  ]
+}
