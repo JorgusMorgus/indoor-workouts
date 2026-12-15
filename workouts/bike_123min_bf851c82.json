@@ -1,0 +1,26 @@
+{
+  "name": "Indoor 123 min",
+  "totalSeconds": 7380,
+  "steps": [
+    {
+      "type": "work",
+      "durationSeconds": 7200,
+      "powerWatts": 110
+    },
+    {
+      "type": "cooldown",
+      "durationSeconds": 60,
+      "powerWatts": 100
+    },
+    {
+      "type": "cooldown",
+      "durationSeconds": 60,
+      "powerWatts": 90
+    },
+    {
+      "type": "cooldown",
+      "durationSeconds": 60,
+      "powerWatts": 80
+    }
+  ]
+}
