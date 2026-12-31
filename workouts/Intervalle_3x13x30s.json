@@ -1,0 +1,401 @@
+{
+  "name": "Intervalle 3x13x30s",
+  "totalSeconds": 3210,
+  "steps": [
+    {
+      "type": "work",
+      "durationSeconds": 600,
+      "powerWatts": 110
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 300,
+      "powerWatts": 110
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 300,
+      "powerWatts": 110
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "work",
+      "durationSeconds": 15,
+      "powerWatts": 100
+    },
+    {
+      "type": "work",
+      "durationSeconds": 30,
+      "powerWatts": 200
+    },
+    {
+      "type": "cooldown",
+      "durationSeconds": 300,
+      "powerWatts": 110
+    }
+  ]
+}
