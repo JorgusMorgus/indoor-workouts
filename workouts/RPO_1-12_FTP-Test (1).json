@@ -17,7 +17,7 @@
     },
     {
       "lengthInSeconds": 15,
-      "powerPercentFTP": 50.5,
+      "powerPercentFTP": 51,
       "intervalType": "CONSTANT"
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "lengthInSeconds": 15,
-      "powerPercentFTP": 50.5,
+      "powerPercentFTP": 51,
       "intervalType": "CONSTANT"
     },
     {
@@ -37,7 +37,7 @@
     },
     {
       "lengthInSeconds": 15,
-      "powerPercentFTP": 50.5,
+      "powerPercentFTP": 51,
       "intervalType": "CONSTANT"
     },
     {
