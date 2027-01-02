@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "bw2_0650e76189",
+  "name": "Intervalle 5 x 2min",
+  "description": "10 min Einrollen, 5 x 2 min 220 W mit 2 min 100 W Pause, 8 min Ausrollen, 3 min Ausfahren. FTP 176 W.",
+  "tags": [
+    "Intervals"
+  ],
+  "segments": [
+    {
+      "lengthInSeconds": 600,
+      "powerPercentFTP": 63,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 120,
+      "powerPercentFTP": 125,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 120,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 120,
+      "powerPercentFTP": 125,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 120,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 120,
+      "powerPercentFTP": 125,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 120,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 120,
+      "powerPercentFTP": 125,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 120,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 120,
+      "powerPercentFTP": 125,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 480,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 60,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 60,
+      "powerPercentFTP": 51,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 60,
+      "powerPercentFTP": 45,
+      "intervalType": "CONSTANT"
+    }
+  ]
+}

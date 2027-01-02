@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "bw2_87e679ddf4",
+  "name": "60min easy",
+  "description": "60 min 120 W, 3 min Ausfahren. FTP 176 W.",
+  "tags": [
+    "Steady"
+  ],
+  "segments": [
+    {
+      "lengthInSeconds": 3600,
+      "powerPercentFTP": 68,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 60,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 60,
+      "powerPercentFTP": 51,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 60,
+      "powerPercentFTP": 45,
+      "intervalType": "CONSTANT"
+    }
+  ]
+}

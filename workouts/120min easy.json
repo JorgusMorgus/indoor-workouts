@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "bw2_d8d42e83fa",
+  "name": "120min easy",
+  "description": "120 min 120 W, 3 min Ausfahren. FTP 176 W.",
+  "tags": [
+    "Steady"
+  ],
+  "segments": [
+    {
+      "lengthInSeconds": 7200,
+      "powerPercentFTP": 68,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 60,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 60,
+      "powerPercentFTP": 51,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 60,
+      "powerPercentFTP": 45,
+      "intervalType": "CONSTANT"
+    }
+  ]
+}

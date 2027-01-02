@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "RPO_1-12_FTP_Test",
+  "name": "RPO 1-12 FTP-Test",
+  "description": "RPO 1-12 Test: 10 min warm-up incl. 3x15 s high cadence, 60 s all-out at 300 W, 20 min recovery at 100 W, 12 min all-out, 12 min cool-down. During both test efforts, adjust resistance/power manually to ride all-out.",
+  "tags": [
+    "FTP",
+    "RPO",
+    "Test",
+    "Cycling"
+  ],
+  "segments": [
+    {
+      "lengthInSeconds": 300,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 58,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 45,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 58,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 45,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 58,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 45,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 120,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 60,
+      "powerPercentFTP": 170,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 1200,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 720,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 720,
+      "powerPercentFTP": 45,
+      "intervalType": "CONSTANT"
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 1,
+  "id": "Intervalle_3x13x30s",
+  "name": "Intervalle 3x13x30s",
+  "description": "10 min Warmup, 3x13 Wiederholungen: 30s 200W / 15s 100W, 5 min Erholung zwischen den Blöcken, 5 min Cooldown. FTP 176W.",
+  "tags": [
+    "Intervals"
+  ],
+  "segments": [
+    {
+      "lengthInSeconds": 600,
+      "powerPercentFTP": 63,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 300,
+      "powerPercentFTP": 63,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 300,
+      "powerPercentFTP": 63,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 15,
+      "powerPercentFTP": 57,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 30,
+      "powerPercentFTP": 114,
+      "intervalType": "CONSTANT"
+    },
+    {
+      "lengthInSeconds": 300,
+      "powerPercentFTP": 63,
+      "intervalType": "CONSTANT"
+    }
+  ]
+}
